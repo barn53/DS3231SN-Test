@@ -30,3 +30,7 @@
 *.exe
 *.out
 *.app
+
+# PlatformIO build output and generated editor metadata
+.pio/
+.vscode/
